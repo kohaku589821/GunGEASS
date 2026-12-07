@@ -1,0 +1,411 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="SourceCode">
+      <UniqueIdentifier>{9aad4437-51eb-4234-9c00-dc4ada62f94d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CWinInit">
+      <UniqueIdentifier>{0394300c-eabc-4954-82cf-64d2a898a012}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CImage">
+      <UniqueIdentifier>{8473e55e-996a-42a3-aa87-bc08d8330fd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCamera">
+      <UniqueIdentifier>{d80feac4-150c-4598-8dd7-19294ab2fef8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGame">
+      <UniqueIdentifier>{9dea98bf-fd9b-4619-bbdd-7c4e0d2421bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameObject">
+      <UniqueIdentifier>{d1d982f9-6acb-4403-944f-c9c6b77a106a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameObject\CStage">
+      <UniqueIdentifier>{a656277b-ba6e-4b1e-83fa-f40355775c7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CSoundManager">
+      <UniqueIdentifier>{ede7a1da-a4f8-4d5f-84c6-d9f3d8dbd1e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CSoundManager\CSound">
+      <UniqueIdentifier>{3f1bd4b6-06cc-4aac-b9a0-1178532f3f80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCollisionResolver">
+      <UniqueIdentifier>{59c0e0e9-cce7-4259-9e3a-765dbbf058c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI">
+      <UniqueIdentifier>{38c839e9-049b-4ee5-96bf-1f123ca22c0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CGameEnd">
+      <UniqueIdentifier>{f37d0d97-133f-442b-b1d0-55b5ff06b87b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CGameEnd\CClear">
+      <UniqueIdentifier>{6a1cff3f-cc0a-4c29-902a-9e070b1a23dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CGameEnd\CGameOver">
+      <UniqueIdentifier>{42e8a7a9-48d8-46dc-8710-fc19bbec93f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CGameEnd\CGameResult">
+      <UniqueIdentifier>{d3b32bbc-566b-494b-ac94-fecb7d767cbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CGameEnd\CInterface">
+      <UniqueIdentifier>{e2023b94-f2c3-47ff-b860-c3c3b8f4176f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CGameEnd\CInterface\CBoss">
+      <UniqueIdentifier>{b65e3dbe-e1dc-4226-99c4-8dedbe064ca6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CGameEnd\CInterface\CUsually">
+      <UniqueIdentifier>{624261f4-5511-40e9-a01f-fe7173710238}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CSelect">
+      <UniqueIdentifier>{8315c25f-cfb9-48c6-b06a-5851e06988e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CRanking">
+      <UniqueIdentifier>{3c11a99d-4e2e-454d-82f0-fd5cb0b7a421}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CTitleFade">
+      <UniqueIdentifier>{b15ff842-bac5-42fb-9f15-f25eb8fd1758}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CPlayersecond">
+      <UniqueIdentifier>{680167e2-9322-4ba4-a00f-3401b79a3ad8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCharacter">
+      <UniqueIdentifier>{5e2a37cb-4d01-4440-97d3-d3bb41130b38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCharacter\CPlayer">
+      <UniqueIdentifier>{5685e83c-add3-41ec-990b-78f2225ca79e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCharacter\CPlayer\CPlayerBullet">
+      <UniqueIdentifier>{85e281e9-e6b6-4694-a36e-a5427a4c4387}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCharacter\CPlayer\CPlayerLife">
+      <UniqueIdentifier>{7b01cb49-c923-43d0-8660-c47eb4f854f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCharacter\CPlayer\CPBomb">
+      <UniqueIdentifier>{68379848-fdc8-48ce-bded-108a5fa1eed9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCharacter\CPlayer\Cspecialweapon">
+      <UniqueIdentifier>{cbefd1a5-50c7-4870-a16e-b477fc1484e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CBoss">
+      <UniqueIdentifier>{2ba7bd96-15d9-466b-92ba-1da9f913af8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CBoss\CCannonb">
+      <UniqueIdentifier>{d6e675d3-78b7-4cc6-832c-c8f4cac02005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CBoss\CCannonb\CCannonBulletb">
+      <UniqueIdentifier>{3dc02bbb-4583-493b-acd2-372d28bd883c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CHitJudgment">
+      <UniqueIdentifier>{8517f15f-e39d-46bd-b18f-6597fc439d97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CBoss\CCannonA">
+      <UniqueIdentifier>{836d5c0a-067c-44c4-9d2e-41959592f84d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CBoss\CCannonA\CCannonBulleta">
+      <UniqueIdentifier>{81608ed6-633e-4c24-b3e4-0cd0820406ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CEnemymanager">
+      <UniqueIdentifier>{c62d383f-3728-44e1-b22e-38ec0d292761}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CEnemymanager\CEnemy1">
+      <UniqueIdentifier>{65bbee06-915e-4593-af02-dea0abf72679}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CEnemymanager\CEnemy1\CEnemy1shot">
+      <UniqueIdentifier>{9ef420d8-5b3f-4bf1-b953-47c1b1e151c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CCharacter\CPlayer\CPBomb\CpBomb2">
+      <UniqueIdentifier>{08770453-2b34-491d-b1a9-9091c168f03d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CEnemymanager\CEnemy2">
+      <UniqueIdentifier>{28ecf2b9-38eb-4dc6-9bbc-42092cf48a21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CBoss\CCannonC">
+      <UniqueIdentifier>{b295d4a3-b28a-44de-809a-e424a1e3e63d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CEnemylist">
+      <UniqueIdentifier>{13685750-def8-4798-9f15-1e23219877a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CPhaselist">
+      <UniqueIdentifier>{c5032cca-521d-4dc0-b7e4-7e5388101e73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CScoreManager">
+      <UniqueIdentifier>{6ed99919-6eb5-4617-b26d-2c97c45460c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CGameUI\CRanking\CRankingSave">
+      <UniqueIdentifier>{1339fc5c-32fb-45c7-815b-8c639f3b043d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CFade">
+      <UniqueIdentifier>{ccf25ec5-653c-43a7-bc8e-4ae10f40e776}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SourceCode\CEnemymanager\CItemEnemy">
+      <UniqueIdentifier>{2aea1134-8b28-453d-9f35-93a71cbfc17c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceCode\Main.cpp">
+      <Filter>SourceCode</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CGame.cpp">
+      <Filter>SourceCode\CGame</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CSound.cpp">
+      <Filter>SourceCode\CSoundManager\CSound</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CWinInit.cpp">
+      <Filter>SourceCode\CWinInit</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CImage.cpp">
+      <Filter>SourceCode\CImage</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CPlayer.cpp">
+      <Filter>SourceCode\CCharacter\CPlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CStage.cpp">
+      <Filter>SourceCode\CGameObject\CStage</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CCamera.cpp">
+      <Filter>SourceCode\CCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CCharacter.cpp">
+      <Filter>SourceCode\CCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CGameObject.cpp">
+      <Filter>SourceCode\CGameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CSoundManager.cpp">
+      <Filter>SourceCode\CSoundManager</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CPlayerBullet.cpp">
+      <Filter>SourceCode\CCharacter\CPlayer\CPlayerBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Cspecialweapon.cpp">
+      <Filter>SourceCode\CCharacter\CPlayer\Cspecialweapon</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CHitJudgment.cpp">
+      <Filter>SourceCode\CHitJudgment</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CCollisionResolver.cpp">
+      <Filter>SourceCode\CCollisionResolver</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CPlayerLife.cpp">
+      <Filter>SourceCode\CCharacter\CPlayer\CPlayerLife</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\pBom.cpp">
+      <Filter>SourceCode\CCharacter\CPlayer\CPBomb</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CTitleFade.cpp">
+      <Filter>SourceCode\CGameUI\CTitleFade</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CItemEnemy.cpp">
+      <Filter>SourceCode\CEnemymanager\CItemEnemy</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CPlayersecond.cpp">
+      <Filter>SourceCode\CPlayersecond</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CClear.cpp">
+      <Filter>SourceCode\CGameUI\CGameEnd\CClear</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CGameOver.cpp">
+      <Filter>SourceCode\CGameUI\CGameEnd\CGameOver</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CGameResult.cpp">
+      <Filter>SourceCode\CGameUI\CGameEnd\CGameResult</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CBossInterface.cpp">
+      <Filter>SourceCode\CGameUI\CGameEnd\CInterface\CBoss</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CGameInterface.cpp">
+      <Filter>SourceCode\CGameUI\CGameEnd\CInterface\CUsually</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CRanking.cpp">
+      <Filter>SourceCode\CGameUI\CRanking</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CSelect.cpp">
+      <Filter>SourceCode\CGameUI\CSelect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Enemy1.cpp">
+      <Filter>SourceCode\CEnemymanager\CEnemy1</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Enemy1Shot.cpp">
+      <Filter>SourceCode\CEnemymanager\CEnemy1\CEnemy1shot</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CBoss.cpp">
+      <Filter>SourceCode\CBoss</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CCannonB.cpp">
+      <Filter>SourceCode\CBoss\CCannonb</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CBossBulletB.cpp">
+      <Filter>SourceCode\CBoss\CCannonb\CCannonBulletb</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CCannonA.cpp">
+      <Filter>SourceCode\CBoss\CCannonA</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CBossBulletA.cpp">
+      <Filter>SourceCode\CBoss\CCannonA\CCannonBulleta</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CEnemymanager.cpp">
+      <Filter>SourceCode\CEnemymanager</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CpBomb2.cpp">
+      <Filter>SourceCode\CCharacter\CPlayer\CPBomb\CpBomb2</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CEnemy2.cpp">
+      <Filter>SourceCode\CEnemymanager\CEnemy2</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CCannonC.cpp">
+      <Filter>SourceCode\CBoss\CCannonC</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CEnemylist.cpp">
+      <Filter>SourceCode\CEnemylist</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CPhaselist.cpp">
+      <Filter>SourceCode\CPhaselist</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CScoreManager.cpp">
+      <Filter>SourceCode\CScoreManager</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CRankingSave.cpp">
+      <Filter>SourceCode\CGameUI\CRanking\CRankingSave</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\CFade.cpp">
+      <Filter>SourceCode\CFade</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceCode\Global.h">
+      <Filter>SourceCode</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CGame.h">
+      <Filter>SourceCode\CGame</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CSound.h">
+      <Filter>SourceCode\CSoundManager\CSound</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CWinInit.h">
+      <Filter>SourceCode\CWinInit</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CImage.h">
+      <Filter>SourceCode\CImage</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\MyMath.h">
+      <Filter>SourceCode</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\MyMacro.h">
+      <Filter>SourceCode</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CStage.h">
+      <Filter>SourceCode\CGameObject\CStage</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CCamera.h">
+      <Filter>SourceCode\CCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CCharacter.h">
+      <Filter>SourceCode\CCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CGameObject.h">
+      <Filter>SourceCode\CGameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CSoundManager.h">
+      <Filter>SourceCode\CSoundManager</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CPlayerBullet.h">
+      <Filter>SourceCode\CCharacter\CPlayer\CPlayerBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CPlayer.h">
+      <Filter>SourceCode\CCharacter\CPlayer</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Cspecialweapon.h">
+      <Filter>SourceCode\CCharacter\CPlayer\Cspecialweapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CHitJudgment.h">
+      <Filter>SourceCode\CHitJudgment</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CCollisionResolver.h">
+      <Filter>SourceCode\CCollisionResolver</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CPlayerLife.h">
+      <Filter>SourceCode\CCharacter\CPlayer\CPlayerLife</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\pBom.h">
+      <Filter>SourceCode\CCharacter\CPlayer\CPBomb</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CTitleFade.h">
+      <Filter>SourceCode\CGameUI\CTitleFade</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CItemEnemy.h">
+      <Filter>SourceCode\CEnemymanager\CItemEnemy</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CPlayersecond.h">
+      <Filter>SourceCode\CPlayersecond</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CClear.h">
+      <Filter>SourceCode\CGameUI\CGameEnd\CClear</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CGameOver.h">
+      <Filter>SourceCode\CGameUI\CGameEnd\CGameOver</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CGameResult.h">
+      <Filter>SourceCode\CGameUI\CGameEnd\CGameResult</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CBossInterface.h">
+      <Filter>SourceCode\CGameUI\CGameEnd\CInterface\CBoss</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CGameInterface.h">
+      <Filter>SourceCode\CGameUI\CGameEnd\CInterface\CUsually</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CRanking.h">
+      <Filter>SourceCode\CGameUI\CRanking</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CSelect.h">
+      <Filter>SourceCode\CGameUI\CSelect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Enemy1.h">
+      <Filter>SourceCode\CEnemymanager\CEnemy1</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Enemy1Shot.h">
+      <Filter>SourceCode\CEnemymanager\CEnemy1\CEnemy1shot</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CBoss.h">
+      <Filter>SourceCode\CBoss</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CCannonB.h">
+      <Filter>SourceCode\CBoss\CCannonb</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CBossBulletB.h">
+      <Filter>SourceCode\CBoss\CCannonb\CCannonBulletb</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CCannonA.h">
+      <Filter>SourceCode\CBoss\CCannonA</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CBossBulletA.h">
+      <Filter>SourceCode\CBoss\CCannonA\CCannonBulleta</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CEnemymanager.h">
+      <Filter>SourceCode\CEnemymanager</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CpBomb2.h">
+      <Filter>SourceCode\CCharacter\CPlayer\CPBomb\CpBomb2</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CEnemy2.h">
+      <Filter>SourceCode\CEnemymanager\CEnemy2</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CCannonC.h">
+      <Filter>SourceCode\CBoss\CCannonC</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CEnemylist.h">
+      <Filter>SourceCode\CEnemylist</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CPhaselist.h">
+      <Filter>SourceCode\CPhaselist</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CScoreManager.h">
+      <Filter>SourceCode\CScoreManager</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CRankingSave.h">
+      <Filter>SourceCode\CGameUI\CRanking\CRankingSave</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\CFade.h">
+      <Filter>SourceCode\CFade</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
